@@ -52,25 +52,39 @@ int main(){
         cout << "-----------------" << endl;
         
         cout << "1. Look Up Song" << endl;
-        cout << "2. " << endl;
-        cout << "3. " << endl;
-        cout << "4. " << endl;
-        cout << "5. " << endl;
+        cout << "2. Add Song" << endl;
+        cout << "3. View Playlist" << endl;
+        cout << "4. View Recently Listened To Songs" << endl;
+        cout << "5. View Upcoming Songs" << endl;
+        cout << "6. END" << endl;
 
         cout << "Enter Choice: ";
         cin >> CHOICE;
 
         switch(CHOICE){
             case(1):
+                int ID;
+                cout << "Enter ID of the song you want to look up" << endl;
+                cin >> ID;
 
+                auto it = hash_table.find(ID);
+
+                if(it != hash_table.end()){
+                    cout << "ID" << it->first << endl;
+                    cout << 
+                }
             case(2):
-
+                cout << "Coming soon!" << endl;
+                break;
             case(3):
-
+                cout << "Coming soon!" << endl;
+                break;
             case(4):
-
+                cout << "Coming soon!" << endl;
+                break;
             case(5):
-
+                cout << "Coming soon!" << endl;
+                break;
             case(6):
                 cout << "Exiting Playlist!" << endl;
                 return 0;
