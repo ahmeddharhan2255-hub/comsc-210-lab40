@@ -62,17 +62,25 @@ int main(){
         cin >> CHOICE;
 
         switch(CHOICE){
-            case(1):
+            case(1):{
                 int ID;
-                cout << "Enter ID of the song you want to look up" << endl;
+                cout << "Enter Song ID: ";
                 cin >> ID;
+                cout << endl;
 
                 auto it = hash_table.find(ID);
 
                 if(it != hash_table.end()){
-                    cout << "ID" << it->first << endl;
-                    cout << 
+                    cout << "Song Found!" << endl;
+                    cout << "Name:" << it->second.name << endl;
+                    cout << "Artist: " << it->second.artist << endl;
+                    cout << "Year Released: " << it->second.year << endl;
                 }
+                else{
+                    cout << "Invalid ID entered! Song Not Found!" << endl;
+                }
+            }
+                break;
             case(2):
                 cout << "Coming soon!" << endl;
                 break;
