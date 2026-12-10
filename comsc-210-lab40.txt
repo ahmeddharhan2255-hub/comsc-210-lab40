@@ -27,8 +27,9 @@ int main(){
     }
 
     string line;
+    Song s;
     while(getline(file, line)){
-        
+
     }
 
 }
