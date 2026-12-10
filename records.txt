@@ -15,6 +15,6 @@
 114, Titanium, David Guetta, 2011
 115, Chandelier, Sia, 2014
 116, Red Swan, Yoshiki, 2018
-117,
-118,
-119,
+117, Locked Out of Heaven, Bruno Mars, 2012
+118, Good Time, Owl City, 2012
+119, Clarity, Zedd, 2012

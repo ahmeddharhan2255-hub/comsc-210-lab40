@@ -17,6 +17,12 @@ struct Song{
 
 int main(){
 
-    
+    unordered_map<int, > hash_table;
 
+    ifstream file("records.txt");
+
+    if(!file.is_open()){
+        cout << "Error! File could not be opened" << endl;
+        return 1;
+    }
 }
