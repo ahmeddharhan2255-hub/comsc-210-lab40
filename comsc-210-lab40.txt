@@ -44,5 +44,7 @@ int main(){
         hash_table[s.songID] = s;
     }
 
-
+    cout << "-----------------" << endl;
+    cout << "PlayList Options" << endl;
+    cout << "-----------------" << endl;
 }
