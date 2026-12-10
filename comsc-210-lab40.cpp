@@ -64,7 +64,7 @@ int main(){
         switch(CHOICE){
             case(1):{
                 int ID;
-                cout << "Enter Song ID: ";
+                cout << "Enter Song ID (100-119): ";
                 cin >> ID;
                 cout << endl;
 
@@ -99,7 +99,9 @@ int main(){
 
             default:
                 cout << "You entered an invalid choice! Try Again" << endl;
+                break;
         }
     }
 
 }
+
