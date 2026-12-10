@@ -9,6 +9,7 @@
 
 using namespace std;
 
+//Struct Definition
 struct Song{
     int songID;
     string name;
@@ -18,6 +19,7 @@ struct Song{
 
 int main(){
 
+    //File Reading into Hash Table
     ifstream file("records.txt");
 
     unordered_map<int, Song> hash_table;
@@ -30,6 +32,7 @@ int main(){
     string line;
     Song s;
 
+    //Using a temp class to read data in hash table
     while(file >> s.songID){
         file.ignore();
 
@@ -41,5 +44,5 @@ int main(){
         hash_table[s.songID] = s;
     }
 
-    
+
 }
