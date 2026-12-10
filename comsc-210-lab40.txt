@@ -1,1 +1,19 @@
-//C
+//COMSC-210 | Lab 40 | Ahmad Dharhan
+
+#include <iostream>
+#include <algorithm>
+#include <queue>
+#include <unordered_map>
+
+using namespace std;
+
+struct Song{
+    int ID;
+    int year;
+    string artist;
+    string name;
+}
+
+int main(){
+
+}
