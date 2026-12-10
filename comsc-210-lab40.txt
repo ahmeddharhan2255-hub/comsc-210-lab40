@@ -9,11 +9,11 @@
 using namespace std;
 
 struct Song{
-    int ID;
-    int year;
-    string artist;
+    int songID;
     string name;
-}
+    string artist;
+    int year;
+};
 
 int main(){
 
@@ -28,8 +28,9 @@ int main(){
 
     string line;
     Song s;
-    while(getline(file, line)){
 
-    }
+    while(getline(file >> )){
+        
+    }   
 
 }
