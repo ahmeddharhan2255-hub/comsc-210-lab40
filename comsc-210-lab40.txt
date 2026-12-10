@@ -5,6 +5,7 @@
 #include <queue>
 #include <unordered_map>
 #include <fstream>
+#include <string>
 
 using namespace std;
 
@@ -17,9 +18,9 @@ struct Song{
 
 int main(){
 
-    unordered_map<int, Song> hash_table;
-
     ifstream file("records.txt");
+
+    unordered_map<int, Song> hash_table;
 
     if(!file.is_open()){
         cout << "Error! File could not be opened" << endl;
@@ -29,8 +30,16 @@ int main(){
     string line;
     Song s;
 
-    while(getline(file >> )){
-        
-    }   
+    while(file >> s.songID){
+        file.ignore();
 
+        getline(file, s.name, ',' );
+        getline(file, s.artist,',');
+
+        file >> s.year;
+
+        hash_table[s.songID] = s;
+    }
+
+    
 }
